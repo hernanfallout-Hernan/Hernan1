@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Ejercicio.CARRITO">
+    <Position X="6.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAgAAACAAAAAAAAAAAAQAAAAAAAAAgEQAAAAAAAQ=</HashCode>
+      <FileName>CARRITO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Ejercicio.SALCHICHA">
+    <Position X="1.25" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAgAAEAAAAAAAQAAAAAAAAAAAAAAAAAAQ=</HashCode>
+      <FileName>SALCHICHA.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Ejercicio.PAN">
+    <Position X="3.75" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAAAoAACAAAAAAAAAAAAAACAIAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>PAN.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Ejercicio.MOSTAZA">
+    <Position X="5.25" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>MOSTAZA.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Ejercicio.MAYONESA">
+    <Position X="3.25" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>MAYONESA.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Ejercicio.TOPPING">
+    <Position X="9.75" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CgAAAAAAAAAAAAAAAAAAAAAAAAIAQAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TOPPING.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Ejercicio.PAPAS">
+    <Position X="11.5" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAABAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAA=</HashCode>
+      <FileName>PAPAS.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Ejercicio.QUESO">
+    <Position X="7.75" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>QUESO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Ejercicio.ADHEREZO">
+    <Position X="4" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAABAAAgAAQAAAAAAAAAAAAAAAABAA=</HashCode>
+      <FileName>ADHEREZO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Ejercicio.PANCHO">
+    <Position X="1.5" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAIA=</HashCode>
+      <FileName>PANCHO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
