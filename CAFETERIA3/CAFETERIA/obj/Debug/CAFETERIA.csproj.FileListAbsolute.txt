@@ -1,0 +1,14 @@
+C:\Users\Usuario\source\repos\CAFETERIA\CAFETERIA\bin\Debug\CAFETERIA.exe.config
+C:\Users\Usuario\source\repos\CAFETERIA\CAFETERIA\bin\Debug\CAFETERIA.exe
+C:\Users\Usuario\source\repos\CAFETERIA\CAFETERIA\bin\Debug\CAFETERIA.pdb
+C:\Users\Usuario\source\repos\CAFETERIA\CAFETERIA\obj\Debug\CAFETERIA.csproj.AssemblyReference.cache
+C:\Users\Usuario\source\repos\CAFETERIA\CAFETERIA\obj\Debug\CAFETERIA.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\CAFETERIA\CAFETERIA\obj\Debug\CAFETERIA.exe
+C:\Users\Usuario\source\repos\CAFETERIA\CAFETERIA\obj\Debug\CAFETERIA.pdb
+C:\Users\Usuario\Downloads\CAFETERIAB\CAFETERIA2\CAFETERIA\bin\Debug\CAFETERIA.exe.config
+C:\Users\Usuario\Downloads\CAFETERIAB\CAFETERIA2\CAFETERIA\bin\Debug\CAFETERIA.exe
+C:\Users\Usuario\Downloads\CAFETERIAB\CAFETERIA2\CAFETERIA\bin\Debug\CAFETERIA.pdb
+C:\Users\Usuario\Downloads\CAFETERIAB\CAFETERIA2\CAFETERIA\obj\Debug\CAFETERIA.csproj.AssemblyReference.cache
+C:\Users\Usuario\Downloads\CAFETERIAB\CAFETERIA2\CAFETERIA\obj\Debug\CAFETERIA.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Downloads\CAFETERIAB\CAFETERIA2\CAFETERIA\obj\Debug\CAFETERIA.exe
+C:\Users\Usuario\Downloads\CAFETERIAB\CAFETERIA2\CAFETERIA\obj\Debug\CAFETERIA.pdb
